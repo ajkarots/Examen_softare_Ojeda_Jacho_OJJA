@@ -21,35 +21,39 @@ namespace ExamenOjedaJonathan
             // --- Escenario 1: Pago con Tarjeta y Notificación por Email ---
             Console.WriteLine("\n--- ESCENARIO 1 ---");
             // Se crean las dependencias concretas
-            IPaymentMethodOJ creditCardPayment = new CreditCardPaymentOJ(200);
+            IPaymentMethodOJ creditCardPayment = new CreditCardPaymentOJ(200,amountToPay);
             INotificationOJ emailNotifier = new EmailNotifierOJ(creditMessage,userName);
 
             // Se inyectan las dependencias al procesador
             Console.WriteLine($"Monto a pagar: {amountToPay:C}");
             Console.WriteLine(value: $"Procesando pago: {PaymentProcessorOJ.ProccesPayment(creditCardPayment)}");
-            Console.WriteLine($"{PaymentProcessorOJ.SendNotification(emailNotifier)}");
-
+            Console.WriteLine(value: $"tiene un saldo de :{PaymentProcessorOJ.DifPayment(creditCardPayment)} ");
+            PaymentProcessorOJ.SendNotification(emailNotifier);
 
             // --- Escenario 2: Pago con Transferencia y Notificación por SMS ---
             Console.WriteLine("\n--- ESCENARIO 2 ---");
-            IPaymentMethodOJ bankTransfer = new BankTransferPaymentOJ();
-            INotificationOJ smsNotifier = new SmsNotifierOJ();
+            IPaymentMethodOJ bankTransfer = new BankTransferPaymentOJ(120, amountToPay);
+            INotificationOJ smsNotifier = new SmsNotifierOJ(smsMessage,userName);
 
-            var paymentProcessor2 = new PaymentProcessorOJ(bankTransfer, smsNotifier);
-            paymentProcessor2.ProcessPaymentAndNotify("Maria Lopez", 200.00m);
-            Console.WriteLine("--------------------");
+            Console.WriteLine($"Monto a pagar: {amountToPay:C}");
+            Console.WriteLine(value: $"Procesando pago: {PaymentProcessorOJ.ProccesPayment(bankTransfer)}");
+            Console.WriteLine(value: $"tiene un saldo de :{PaymentProcessorOJ.DifPayment(bankTransfer)} ");
+            PaymentProcessorOJ.SendNotification(smsNotifier);
 
             // --- Escenario 3: Añadir un nuevo tipo de pago y notificación sin modificar el procesador (OCP) ---
             Console.WriteLine("\n--- ESCENARIO 3 ---");
-            IPaymentMethodOJ cashPayment = new CashPaymentOJ();
-            INotificationOJ whatsAppNotifierA1A2 = new WhatsappNotifierOJ();
+            IPaymentMethodOJ cashPayment = new CashPaymentOJ(90, amountToPay);
+            INotificationOJ whatsAppNotifierA1A2 = new WhatsappNotifierOJ(whatsAppMessage,userName);
+            
+            Console.WriteLine($"Monto a pagar: {amountToPay:C}");
+            Console.WriteLine(value: $"Procesando pago: {PaymentProcessorOJ.ProccesPayment(cashPayment)}");
+            Console.WriteLine(value: $"tiene un saldo de :{PaymentProcessorOJ.DifPayment(cashPayment)} ");
+            PaymentProcessorOJ.SendNotification(whatsAppNotifierA1A2);
+            
 
-            var paymentProcessor3 = new PaymentProcessorOJ(cashPayment, whatsAppNotifierA1A2);
-            paymentProcessor3.ProcessPaymentAndNotify("Carlos Andrade", 50.25m);
-            Console.WriteLine("--------------------");
 
 
-            Console.WriteLine("\n--- Fin del Procesamiento de Pagos A1A2 ---");
+            Console.WriteLine("\n--- Fin del Procesamiento de Pagos---");
             Console.ReadKey();
         }
     }

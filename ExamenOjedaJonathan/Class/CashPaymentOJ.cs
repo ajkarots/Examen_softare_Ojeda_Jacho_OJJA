@@ -5,11 +5,19 @@ namespace ExamenOjedaJonathan.Class;
 internal class CashPaymentOJ : IPaymentMethodOJ
 {
     private decimal _amount;
+    private decimal _debt;
 
-    public CashPaymentOJ(decimal amount)
+    public CashPaymentOJ(decimal amount, decimal debt)
     {
         _amount = amount;
+        _debt = debt;
     }
+
+    public decimal Dif()
+    {
+        return _debt - _amount;
+    }
+
     public decimal Pay()
     {
         return _amount;

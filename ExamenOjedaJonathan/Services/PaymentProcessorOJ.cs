@@ -12,4 +12,8 @@ internal class PaymentProcessorOJ
     public static void SendNotification(INotificationOJ Notification) { 
         Notification.Notify();
     }
+
+    public static decimal DifPayment(IPaymentMethodOJ Payment) { 
+        return Payment.Dif();
+    }
 }

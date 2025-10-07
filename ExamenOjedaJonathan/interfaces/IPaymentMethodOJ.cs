@@ -3,4 +3,5 @@
 public interface IPaymentMethodOJ
 {
     public decimal Pay();
+    public decimal Dif();
 }

@@ -15,32 +15,32 @@
       "RelativeMoniker": "D:0:0:{CF718460-3D62-4591-A448-C66CD0CF94F4}|ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj|solutionrelative:examenojedajonathan\\interfaces\\inotificationoj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CF718460-3D62-4591-A448-C66CD0CF94F4}|ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj|c:\\patrones de software\\examenojedajonathan\\examenojedajonathan\\interfaces\\ipaymentmethodoj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CF718460-3D62-4591-A448-C66CD0CF94F4}|ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj|solutionrelative:examenojedajonathan\\interfaces\\ipaymentmethodoj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CF718460-3D62-4591-A448-C66CD0CF94F4}|ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj|c:\\patrones de software\\examenojedajonathan\\examenojedajonathan\\class\\emailnotifieroj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CF718460-3D62-4591-A448-C66CD0CF94F4}|ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj|solutionrelative:examenojedajonathan\\class\\emailnotifieroj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CF718460-3D62-4591-A448-C66CD0CF94F4}|ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj|c:\\patrones de software\\examenojedajonathan\\examenojedajonathan\\class\\whatsappnotifieroj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CF718460-3D62-4591-A448-C66CD0CF94F4}|ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj|solutionrelative:examenojedajonathan\\class\\whatsappnotifieroj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CF718460-3D62-4591-A448-C66CD0CF94F4}|ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj|c:\\patrones de software\\examenojedajonathan\\examenojedajonathan\\class\\banktransferpaymentoj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CF718460-3D62-4591-A448-C66CD0CF94F4}|ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj|solutionrelative:examenojedajonathan\\class\\banktransferpaymentoj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CF718460-3D62-4591-A448-C66CD0CF94F4}|ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj|c:\\patrones de software\\examenojedajonathan\\examenojedajonathan\\class\\cashpaymentoj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CF718460-3D62-4591-A448-C66CD0CF94F4}|ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj|solutionrelative:examenojedajonathan\\class\\cashpaymentoj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{CF718460-3D62-4591-A448-C66CD0CF94F4}|ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj|c:\\patrones de software\\examenojedajonathan\\examenojedajonathan\\class\\creditcardpaymentoj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CF718460-3D62-4591-A448-C66CD0CF94F4}|ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj|solutionrelative:examenojedajonathan\\class\\creditcardpaymentoj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{CF718460-3D62-4591-A448-C66CD0CF94F4}|ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj|c:\\patrones de software\\examenojedajonathan\\examenojedajonathan\\class\\smsnotifieroj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CF718460-3D62-4591-A448-C66CD0CF94F4}|ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj|solutionrelative:examenojedajonathan\\class\\smsnotifieroj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF718460-3D62-4591-A448-C66CD0CF94F4}|ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj|c:\\patrones de software\\examenojedajonathan\\examenojedajonathan\\class\\whatsappnotifieroj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF718460-3D62-4591-A448-C66CD0CF94F4}|ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj|solutionrelative:examenojedajonathan\\class\\whatsappnotifieroj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF718460-3D62-4591-A448-C66CD0CF94F4}|ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj|c:\\patrones de software\\examenojedajonathan\\examenojedajonathan\\class\\emailnotifieroj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF718460-3D62-4591-A448-C66CD0CF94F4}|ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj|solutionrelative:examenojedajonathan\\class\\emailnotifieroj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF718460-3D62-4591-A448-C66CD0CF94F4}|ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj|c:\\patrones de software\\examenojedajonathan\\examenojedajonathan\\class\\cashpaymentoj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF718460-3D62-4591-A448-C66CD0CF94F4}|ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj|solutionrelative:examenojedajonathan\\class\\cashpaymentoj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF718460-3D62-4591-A448-C66CD0CF94F4}|ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj|c:\\patrones de software\\examenojedajonathan\\examenojedajonathan\\class\\banktransferpaymentoj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF718460-3D62-4591-A448-C66CD0CF94F4}|ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj|solutionrelative:examenojedajonathan\\class\\banktransferpaymentoj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF718460-3D62-4591-A448-C66CD0CF94F4}|ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj|c:\\patrones de software\\examenojedajonathan\\examenojedajonathan\\interfaces\\ipaymentmethodoj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF718460-3D62-4591-A448-C66CD0CF94F4}|ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj|solutionrelative:examenojedajonathan\\interfaces\\ipaymentmethodoj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{CF718460-3D62-4591-A448-C66CD0CF94F4}|ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj|c:\\patrones de software\\examenojedajonathan\\examenojedajonathan\\examenojedajonathan.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
@@ -54,60 +54,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "EmailNotifierOJ.cs",
-              "DocumentMoniker": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\Class\\EmailNotifierOJ.cs",
-              "RelativeDocumentMoniker": "ExamenOjedaJonathan\\Class\\EmailNotifierOJ.cs",
-              "ToolTip": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\Class\\EmailNotifierOJ.cs",
-              "RelativeToolTip": "ExamenOjedaJonathan\\Class\\EmailNotifierOJ.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T15:28:24.144Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "CashPaymentOJ.cs",
-              "DocumentMoniker": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\Class\\CashPaymentOJ.cs",
-              "RelativeDocumentMoniker": "ExamenOjedaJonathan\\Class\\CashPaymentOJ.cs",
-              "ToolTip": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\Class\\CashPaymentOJ.cs",
-              "RelativeToolTip": "ExamenOjedaJonathan\\Class\\CashPaymentOJ.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T15:27:40.142Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "CreditCardPaymentOJ.cs",
-              "DocumentMoniker": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\Class\\CreditCardPaymentOJ.cs",
-              "RelativeDocumentMoniker": "ExamenOjedaJonathan\\Class\\CreditCardPaymentOJ.cs",
-              "ToolTip": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\Class\\CreditCardPaymentOJ.cs",
-              "RelativeToolTip": "ExamenOjedaJonathan\\Class\\CreditCardPaymentOJ.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T15:21:31.599Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "BankTransferPaymentOJ.cs",
-              "DocumentMoniker": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\Class\\BankTransferPaymentOJ.cs",
-              "RelativeDocumentMoniker": "ExamenOjedaJonathan\\Class\\BankTransferPaymentOJ.cs",
-              "ToolTip": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\Class\\BankTransferPaymentOJ.cs",
-              "RelativeToolTip": "ExamenOjedaJonathan\\Class\\BankTransferPaymentOJ.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T15:27:07.989Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -116,35 +64,9 @@
               "RelativeDocumentMoniker": "ExamenOjedaJonathan\\Program.cs",
               "ToolTip": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\Program.cs",
               "RelativeToolTip": "ExamenOjedaJonathan\\Program.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAgwB0AAABMAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwDAAAABrAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-07T15:07:24.441Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "PaymentProcessorOJ.cs",
-              "DocumentMoniker": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\Services\\PaymentProcessorOJ.cs",
-              "RelativeDocumentMoniker": "ExamenOjedaJonathan\\Services\\PaymentProcessorOJ.cs",
-              "ToolTip": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\Services\\PaymentProcessorOJ.cs",
-              "RelativeToolTip": "ExamenOjedaJonathan\\Services\\PaymentProcessorOJ.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T15:32:26.08Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "IPaymentMethodOJ.cs",
-              "DocumentMoniker": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\interfaces\\IPaymentMethodOJ.cs",
-              "RelativeDocumentMoniker": "ExamenOjedaJonathan\\interfaces\\IPaymentMethodOJ.cs",
-              "ToolTip": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\interfaces\\IPaymentMethodOJ.cs",
-              "RelativeToolTip": "ExamenOjedaJonathan\\interfaces\\IPaymentMethodOJ.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T15:17:42.343Z",
               "EditorCaption": ""
             },
             {
@@ -155,7 +77,7 @@
               "RelativeDocumentMoniker": "ExamenOjedaJonathan\\interfaces\\INotificationOJ.cs",
               "ToolTip": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\interfaces\\INotificationOJ.cs",
               "RelativeToolTip": "ExamenOjedaJonathan\\interfaces\\INotificationOJ.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAPAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-07T15:20:47.751Z",
               "EditorCaption": ""
@@ -175,15 +97,93 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 7,
+              "Title": "CashPaymentOJ.cs",
+              "DocumentMoniker": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\Class\\CashPaymentOJ.cs",
+              "RelativeDocumentMoniker": "ExamenOjedaJonathan\\Class\\CashPaymentOJ.cs",
+              "ToolTip": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\Class\\CashPaymentOJ.cs",
+              "RelativeToolTip": "ExamenOjedaJonathan\\Class\\CashPaymentOJ.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T15:27:40.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BankTransferPaymentOJ.cs",
+              "DocumentMoniker": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\Class\\BankTransferPaymentOJ.cs",
+              "RelativeDocumentMoniker": "ExamenOjedaJonathan\\Class\\BankTransferPaymentOJ.cs",
+              "ToolTip": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\Class\\BankTransferPaymentOJ.cs",
+              "RelativeToolTip": "ExamenOjedaJonathan\\Class\\BankTransferPaymentOJ.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T15:27:07.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreditCardPaymentOJ.cs",
+              "DocumentMoniker": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\Class\\CreditCardPaymentOJ.cs",
+              "RelativeDocumentMoniker": "ExamenOjedaJonathan\\Class\\CreditCardPaymentOJ.cs",
+              "ToolTip": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\Class\\CreditCardPaymentOJ.cs",
+              "RelativeToolTip": "ExamenOjedaJonathan\\Class\\CreditCardPaymentOJ.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T15:21:31.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmailNotifierOJ.cs",
+              "DocumentMoniker": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\Class\\EmailNotifierOJ.cs",
+              "RelativeDocumentMoniker": "ExamenOjedaJonathan\\Class\\EmailNotifierOJ.cs",
+              "ToolTip": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\Class\\EmailNotifierOJ.cs",
+              "RelativeToolTip": "ExamenOjedaJonathan\\Class\\EmailNotifierOJ.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T15:28:24.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "SmsNotifierOJ.cs",
               "DocumentMoniker": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\Class\\SmsNotifierOJ.cs",
               "RelativeDocumentMoniker": "ExamenOjedaJonathan\\Class\\SmsNotifierOJ.cs",
               "ToolTip": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\Class\\SmsNotifierOJ.cs",
               "RelativeToolTip": "ExamenOjedaJonathan\\Class\\SmsNotifierOJ.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABAAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAWwBIAAABLAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-07T15:31:04.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PaymentProcessorOJ.cs",
+              "DocumentMoniker": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\Services\\PaymentProcessorOJ.cs",
+              "RelativeDocumentMoniker": "ExamenOjedaJonathan\\Services\\PaymentProcessorOJ.cs",
+              "ToolTip": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\Services\\PaymentProcessorOJ.cs",
+              "RelativeToolTip": "ExamenOjedaJonathan\\Services\\PaymentProcessorOJ.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T15:32:26.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IPaymentMethodOJ.cs",
+              "DocumentMoniker": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\interfaces\\IPaymentMethodOJ.cs",
+              "RelativeDocumentMoniker": "ExamenOjedaJonathan\\interfaces\\IPaymentMethodOJ.cs",
+              "ToolTip": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\interfaces\\IPaymentMethodOJ.cs",
+              "RelativeToolTip": "ExamenOjedaJonathan\\interfaces\\IPaymentMethodOJ.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T15:17:42.343Z",
               "EditorCaption": ""
             },
             {

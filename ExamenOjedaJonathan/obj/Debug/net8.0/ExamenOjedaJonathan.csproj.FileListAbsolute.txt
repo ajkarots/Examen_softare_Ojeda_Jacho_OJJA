@@ -1,0 +1,15 @@
+C:\patrones de software\ExamenOjedaJonathan\ExamenOjedaJonathan\obj\Debug\net8.0\ExamenOjedaJonathan.GeneratedMSBuildEditorConfig.editorconfig
+C:\patrones de software\ExamenOjedaJonathan\ExamenOjedaJonathan\obj\Debug\net8.0\ExamenOjedaJonathan.AssemblyInfoInputs.cache
+C:\patrones de software\ExamenOjedaJonathan\ExamenOjedaJonathan\obj\Debug\net8.0\ExamenOjedaJonathan.AssemblyInfo.cs
+C:\patrones de software\ExamenOjedaJonathan\ExamenOjedaJonathan\obj\Debug\net8.0\ExamenOjedaJonathan.csproj.CoreCompileInputs.cache
+C:\patrones de software\ExamenOjedaJonathan\ExamenOjedaJonathan\obj\Debug\net8.0\ExamenOjedaJonathan.sourcelink.json
+C:\patrones de software\ExamenOjedaJonathan\ExamenOjedaJonathan\bin\Debug\net8.0\ExamenOjedaJonathan.exe
+C:\patrones de software\ExamenOjedaJonathan\ExamenOjedaJonathan\bin\Debug\net8.0\ExamenOjedaJonathan.deps.json
+C:\patrones de software\ExamenOjedaJonathan\ExamenOjedaJonathan\bin\Debug\net8.0\ExamenOjedaJonathan.runtimeconfig.json
+C:\patrones de software\ExamenOjedaJonathan\ExamenOjedaJonathan\bin\Debug\net8.0\ExamenOjedaJonathan.dll
+C:\patrones de software\ExamenOjedaJonathan\ExamenOjedaJonathan\bin\Debug\net8.0\ExamenOjedaJonathan.pdb
+C:\patrones de software\ExamenOjedaJonathan\ExamenOjedaJonathan\obj\Debug\net8.0\ExamenOjedaJonathan.dll
+C:\patrones de software\ExamenOjedaJonathan\ExamenOjedaJonathan\obj\Debug\net8.0\refint\ExamenOjedaJonathan.dll
+C:\patrones de software\ExamenOjedaJonathan\ExamenOjedaJonathan\obj\Debug\net8.0\ExamenOjedaJonathan.pdb
+C:\patrones de software\ExamenOjedaJonathan\ExamenOjedaJonathan\obj\Debug\net8.0\ExamenOjedaJonathan.genruntimeconfig.cache
+C:\patrones de software\ExamenOjedaJonathan\ExamenOjedaJonathan\obj\Debug\net8.0\ref\ExamenOjedaJonathan.dll

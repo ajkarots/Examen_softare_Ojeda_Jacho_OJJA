@@ -13,8 +13,8 @@ internal class WhatsappNotifierOJ : INotificationOJ
         _message= message;
     }
 
-    public string Notify()
+    public void Notify()
     {
-        return $"Notificacion por WhatsApp: {_message} para  {_user}";
+        Console.WriteLine($"Notificacion por WhatsApp: {_message} para  {_user}");
     }
 }

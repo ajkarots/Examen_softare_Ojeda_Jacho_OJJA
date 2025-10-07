@@ -14,8 +14,8 @@ internal class SmsNotifierOJ : INotificationOJ
     }
 
 
-    public string Notify()
+    public void Notify()
     {
-        return $"Notificacion por SMS: {_message} para {_user}";
+        Console.WriteLine($"Notificacion por SMS: {_message} para {_user}");
     }
 }
