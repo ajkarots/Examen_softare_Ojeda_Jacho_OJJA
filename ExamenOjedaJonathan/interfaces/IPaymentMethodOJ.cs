@@ -1,6 +1,6 @@
 ﻿namespace ExamenOjedaJonathan.interfaces;
 
-public interface IPayment
+public interface IPaymentMethodOJ
 {
     public void Pay(Decimal amount);
 }
