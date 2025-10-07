@@ -66,8 +66,7 @@
               "RelativeToolTip": "ExamenOjedaJonathan\\Services\\PaymentProcessorOJ.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAQwBUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T15:32:26.08Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-07T15:32:26.08Z"
             },
             {
               "$type": "Document",
@@ -79,8 +78,7 @@
               "RelativeToolTip": "ExamenOjedaJonathan\\Class\\EmailNotifierOJ.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T15:28:24.144Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-07T15:28:24.144Z"
             },
             {
               "$type": "Document",
@@ -92,8 +90,7 @@
               "RelativeToolTip": "ExamenOjedaJonathan\\Class\\CreditCardPaymentOJ.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T15:21:31.599Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-07T15:21:31.599Z"
             },
             {
               "$type": "Document",
@@ -105,8 +102,7 @@
               "RelativeToolTip": "ExamenOjedaJonathan\\interfaces\\INotificationOJ.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T15:20:47.751Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-07T15:20:47.751Z"
             },
             {
               "$type": "Document",
@@ -118,8 +114,7 @@
               "RelativeToolTip": "ExamenOjedaJonathan\\interfaces\\IPaymentMethodOJ.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T15:17:42.343Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-07T15:17:42.343Z"
             },
             {
               "$type": "Document",
@@ -131,8 +126,7 @@
               "RelativeToolTip": "ExamenOjedaJonathan\\Program.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAABFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T15:07:24.441Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-07T15:07:24.441Z"
             },
             {
               "$type": "Document",
@@ -144,8 +138,7 @@
               "RelativeToolTip": "ExamenOjedaJonathan\\Class\\CashPaymentOJ.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T15:27:40.142Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-07T15:27:40.142Z"
             },
             {
               "$type": "Document",
@@ -157,8 +150,7 @@
               "RelativeToolTip": "ExamenOjedaJonathan\\Class\\SmsNotifierOJ.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T15:31:04.56Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-07T15:31:04.56Z"
             },
             {
               "$type": "Document",
@@ -168,7 +160,7 @@
               "RelativeDocumentMoniker": "ExamenOjedaJonathan\\Class\\BankTransferPaymentOJ.cs",
               "ToolTip": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\Class\\BankTransferPaymentOJ.cs",
               "RelativeToolTip": "ExamenOjedaJonathan\\Class\\BankTransferPaymentOJ.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-07T15:27:07.989Z",
               "EditorCaption": ""
@@ -183,21 +175,19 @@
               "RelativeToolTip": "ExamenOjedaJonathan\\Class\\WhatsAppNotifierOJ.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T15:40:54.422Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-07T15:40:54.422Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "ExamenOjedaJonathan",
+              "Title": "ExamenOjedaJonathan.csproj",
               "DocumentMoniker": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj",
               "RelativeDocumentMoniker": "ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj",
               "ToolTip": "C:\\patrones de software\\ExamenOjedaJonathan\\ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj",
               "RelativeToolTip": "ExamenOjedaJonathan\\ExamenOjedaJonathan.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-10-07T15:31:47.3Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-07T15:31:47.3Z"
             }
           ]
         }

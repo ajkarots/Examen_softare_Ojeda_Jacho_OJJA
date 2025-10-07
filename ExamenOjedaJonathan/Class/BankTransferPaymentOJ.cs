@@ -9,3 +9,4 @@ internal class BankTransferPaymentOJ : IPaymentMethodOJ
         Console.WriteLine($"Pago {amount} usando transferencia bancaria.");
     }
 }
+sss
