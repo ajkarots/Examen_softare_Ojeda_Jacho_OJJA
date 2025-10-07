@@ -2,5 +2,5 @@
 
 internal interface INotificationOJ
 {
-    public void Notify(string message,string user);
+    public void Notify();
 }

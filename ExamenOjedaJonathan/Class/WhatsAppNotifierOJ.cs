@@ -1,9 +1,20 @@
-﻿namespace ExamenOjedaJonathan.Class;
+﻿using ExamenOjedaJonathan.interfaces;
 
-internal class WhatsappNotifierOJ
+namespace ExamenOjedaJonathan.Class;
+
+internal class WhatsappNotifierOJ : INotificationOJ
 {
-    public void Notify(string message)
+    private string _user;
+    private string _message;
+
+    public WhatsappNotifierOJ(string user,string message)
     {
-        Console.WriteLine($"Notificacion por WhatsApp: {message}");
+        _user= user;
+        _message= message;
+    }
+
+    public string Notify()
+    {
+        return $"Notificacion por WhatsApp: {_message} para  {_user}";
     }
 }

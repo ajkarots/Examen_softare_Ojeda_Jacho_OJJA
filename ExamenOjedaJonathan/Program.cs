@@ -13,17 +13,21 @@ namespace ExamenOjedaJonathan
             // Datos inicializados internamente
             decimal amountToPay = 150.75m;
             string userName = "Juan Perez";
+            string creditMessage ="Pago con tarjeta exitoso";
+            string smsMessage = "Pago con transferencia exitoso";
+            string whatsAppMessage = "Pago en efectivo exitoso";
+
 
             // --- Escenario 1: Pago con Tarjeta y Notificación por Email ---
             Console.WriteLine("\n--- ESCENARIO 1 ---");
             // Se crean las dependencias concretas
             IPaymentMethodOJ creditCardPayment = new CreditCardPaymentOJ(200);
-            INotificationOJ emailNotifier = new EmailNotifierOJ("hola");
+            INotificationOJ emailNotifier = new EmailNotifierOJ(creditMessage,userName);
 
             // Se inyectan las dependencias al procesador
-            var paymentProcessor = new PaymentProcessorOJ(creditCardPayment, emailNotifier);
-            paymentProcessor.ProcessPaymentAndNotify(userName, amountToPay);
-            Console.WriteLine("--------------------");
+            Console.WriteLine($"Monto a pagar: {amountToPay:C}");
+            Console.WriteLine(value: $"Procesando pago: {PaymentProcessorOJ.ProccesPayment(creditCardPayment)}");
+            Console.WriteLine($"{PaymentProcessorOJ.SendNotification(emailNotifier)}");
 
 
             // --- Escenario 2: Pago con Transferencia y Notificación por SMS ---

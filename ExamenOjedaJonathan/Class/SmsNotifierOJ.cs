@@ -1,9 +1,21 @@
-﻿namespace ExamenOjedaJonathan.Class;
+﻿using ExamenOjedaJonathan.interfaces;
 
-internal class SmsNotifierOJ
+namespace ExamenOjedaJonathan.Class;
+
+internal class SmsNotifierOJ : INotificationOJ
 {
-    public void Notify(string message)
+    private string _message;
+    private string _user;
+
+    public SmsNotifierOJ(string message,string user)
     {
-        Console.WriteLine($"Notificacion por SMS: {message}");
+        _message =message;
+        _user = user;
+    }
+
+
+    public string Notify()
+    {
+        return $"Notificacion por SMS: {_message} para {_user}";
     }
 }

@@ -4,8 +4,14 @@ namespace ExamenOjedaJonathan.Class;
 
 internal class CashPaymentOJ : IPaymentMethodOJ
 {
-    public void Pay(Decimal amount)
+    private decimal _amount;
+
+    public CashPaymentOJ(decimal amount)
     {
-        Console.WriteLine($"Pago {amount} en efectivo.");
+        _amount = amount;
+    }
+    public decimal Pay()
+    {
+        return _amount;
     }
 }

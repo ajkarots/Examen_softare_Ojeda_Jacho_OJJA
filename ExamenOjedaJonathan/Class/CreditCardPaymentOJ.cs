@@ -2,23 +2,17 @@
 
 namespace ExamenOjedaJonathan.Class;
 
-public class CreditCardPaymentOJ : IPaymentMethodOJ, INotificationOJ
+public class CreditCardPaymentOJ : IPaymentMethodOJ
 {
-    private decimal _amount;
+    private decimal _amount { get; set; }
 
     public CreditCardPaymentOJ(decimal amount)
     {
-        amount = _amount;
+        _amount = amount;
     }
 
-    public void Notify(string message, string user)
+    public decimal Pay()
     {
-        Console.WriteLine($"El pago de ${_amount} para el usuario '{user}' ha sido procesado exitosamente.");
-        
-    }
-
-    public void Pay(decimal amount)
-    {
-        Console.WriteLine($"Pago {amount} usando tarjeta de credito.");
+        return _amount;
     }
 }

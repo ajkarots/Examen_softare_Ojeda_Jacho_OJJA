@@ -2,5 +2,5 @@
 
 public interface IPaymentMethodOJ
 {
-    public void Pay(Decimal amount);
+    public decimal Pay();
 }

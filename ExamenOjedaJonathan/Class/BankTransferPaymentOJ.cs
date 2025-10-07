@@ -4,9 +4,14 @@ namespace ExamenOjedaJonathan.Class;
 
 internal class BankTransferPaymentOJ : IPaymentMethodOJ
 {
-    public void Pay(Decimal amount)
+    private decimal _amount;
+
+    public BankTransferPaymentOJ(decimal amount)
     {
-        Console.WriteLine($"Pago {amount} usando transferencia bancaria.");
+        _amount = amount;
+    }
+    public decimal Pay()
+    {
+        return _amount;
     }
 }
-sss
